@@ -1,0 +1,4 @@
+OrderNumber,DocumentType,CompanyCode,Supplier_Supplier,PurchasingOrganization,PurchasingGroup,CreatedDate,CreatedBy,Sent
+4500000001,NB,1310,1310,0011,001,2024-06-01,49231,Yes
+4500000002,NB,1310,1311,0012,002,2024-06-02,49230,No
+4500000003,NB,1320,1320,0013,003,2024-06-03,49230,Yes
